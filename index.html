@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUCOM STOR - متجر طبي</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f1f5f9;
+}
+
+/* الهيدر */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d4c74;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo {
+  width: 80px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 18px;
+}
+
+/* الرئيسية */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #00aacc, #005f7f);
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: white;
+  color: #005f7f;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* المنتجات */
+.products {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  background: #0d4c74;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* اقسام */
+.about, .contact {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0d4c74;
+  color: white;
+  margin-top: 20px;
+}
+
+/* واتساب */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25d366;
+  color: white;
+  font-size: 30px;
+  padding: 12px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- زر واتساب -->
+<a href="https://wa.me/967777872234" class="whatsapp" target="_blank">💬</a>
+
+<!-- الهيدر -->
+<header>
+  <img src="https://i.imgur.com/8ah0G0w.png" class="logo">
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#products">المنتجات</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<!-- الرئيسية -->
+<section id="home" class="hero">
+  <h1>مرحبًا بكم في HUCOM STOR</h1>
+  <p>متجرك الموثوق للأدوات الطبية</p>
+  <a href="#products" class="btn">تسوق الآن</a>
+</section>
+
+<!-- المنتجات -->
+<section id="products" class="products">
+  <h2>منتجاتنا</h2>
+
+  <div class="product-container">
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/61p7vC18m1L._AC_SL1500_.jpg">
+      <h3>سماعة Littmann Class III</h3>
+      <p>درجة ثانية - جودة ممتازة</p>
+      <button>اطلب الآن</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/51p1V4AEYJL._AC_SL1500_.jpg">
+      <h3>جهاز ضغط Yuwell</h3>
+      <p>دقة عالية</p>
+      <button>اطلب الآن</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/51-vWf9Tt6L._AC_SL1500_.jpg">
+      <h3>شوكة رنانة 128Hz</h3>
+      <p>للفحص العصبي</p>
+      <button>اطلب الآن</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/51VDaRaoMeg._AC_SL1500_.jpg">
+      <h3>مطرقة فحص الأعصاب</h3>
+      <p>اختبار ردود الأفعال</p>
+      <button>اطلب الآن</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/61kHFuPu6eL._AC_SL1500_.jpg">
+      <h3>ترمومتر رقمي</h3>
+      <p>قياس سريع ودقيق</p>
+      <button>اطلب الآن</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/71i6YewsGxL._AC_SL1500_.jpg">
+      <h3>حقيبة خياطة جراحية</h3>
+      <p>عدة تدريب متكاملة</p>
+      <button>اطلب الآن</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- من نحن -->
+<section id="about" class="about">
+  <h2>من نحن</h2>
+  <p>HUCOM STOR متجر متخصص في بيع الأدوات الطبية للطلاب والأطباء بجودة عالية.</p>
+</section>
+
+<!-- التواصل -->
+<section id="contact" class="contact">
+  <h2>تواصل معنا</h2>
+  <p>📞 777872234</p>
+  <p>📧 hucomstore@gmail.com</p>
+  <p>💳 الحسابات البنكية: تواصل عبر واتساب</p>
+</section>
+
+<footer>
+  <p>© 2026 HUCOM STOR</p>
+</footer>
+
+<script>
+document.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href")).scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
+</script>
+
+</body>
+</html>
